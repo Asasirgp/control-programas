@@ -1,5 +1,5 @@
 {
-  "activo": true,
+  "activo": false,
   "programa_id": "programa_1",
   "version_minima": 18,
   "fecha_inicio": "2026-01-01",
