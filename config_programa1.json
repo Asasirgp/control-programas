@@ -1,0 +1,9 @@
+{
+  "activo": true,
+  "programa_id": "programa_1",
+  "version_minima": 18,
+  "fecha_inicio": "2026-01-01",
+  "fecha_limite": "2026-12-31",
+  "mensaje": "Programa activo",
+  "mensaje_bienvenida": "Acceso comprobado correctamente."
+}
